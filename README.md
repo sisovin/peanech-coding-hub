@@ -208,4 +208,4 @@ MIT
 
 ---
 
-**Peanech Coding Hub** — Designed for the future of hotel management.
+**Peanech Coding Hub** — Designed for the future of Coding Collection.
